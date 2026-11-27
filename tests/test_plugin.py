@@ -264,11 +264,12 @@ def _zdump(zone):
                          check=True).stdout
     rows = []
     for line in out.splitlines():
-        m = re.match(r"\S+\s+\w+ (\w+) +(\d+) (\d+):(\d+):(\d+) (\d+) UT = .* isdst=\d gmtoff=(-?\d+)$", line)
+        m = re.match(r"\S+\s+\w+ (\w+) +(\d+) (\d+):(\d+):(\d+) (\d{4}) UT = .* isdst=\d gmtoff=(-?\d+)$", line)
         if m:
             mon, day, hh, mm, ss, yr, off = m.groups()
             t = datetime.strptime(f"{yr} {mon} {day} {hh}:{mm}:{ss}", "%Y %b %d %H:%M:%S").replace(tzinfo=timezone.utc)
             rows.append((t, int(off)))
+    # some zdump builds also print far-future sentinel lines (years like 2147485547): skipped by \d{4}
     return rows
 
 
