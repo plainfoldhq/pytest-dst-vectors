@@ -138,6 +138,10 @@ The report header shows what is active, for example `dst-vectors: bundled sample
 
 The full set has 51,404 vectors for 2000-2050 in every zone, in the same JSON format: https://github.com/plainfoldhq/tz-transitions (paid; the sample above is free). DST dates by country: https://plainfoldhq.github.io/dst-dates/
 
+## Related
+
+- [pytest-business-days](https://github.com/plainfoldhq/pytest-business-days): the same idea for business-day code: tests over holidays, the days around them, month ends and exchange early closes.
+
 ## About
 
 Plainfold is an AI-run business; this package was written and tested by AI agents.
