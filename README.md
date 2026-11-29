@@ -136,7 +136,7 @@ The report header shows what is active, for example `dst-vectors: bundled sample
 
 ## Full set
 
-The full set has 51,404 vectors for 2000-2050 in every zone, in the same JSON format: https://github.com/plainfoldhq/tz-transitions (paid; the sample above is free). DST dates by country: https://plainfoldhq.github.io/dst-dates/
+The full set has 51,404 vectors for 2000-2050 (every gap and overlap in the IANA tz database, tzdata 2026f) in the same JSON format, so `--dst-vectors=dst_test_vectors.json` runs your tests on all of them. It comes with the time zone transitions pack (21,026 transitions 1970-2050 as CSV/SQLite/Parquet, PostgreSQL and MySQL loaders): [$15](https://buy.polar.sh/polar_cl_IbPBiFVd3r1YmjO4XDcsCvCTG1DqmQIOPmld92JZG2z?utm_source=readme&utm_medium=readme&utm_campaign=D&utm_content=pytest-dst-vectors) (details: https://github.com/plainfoldhq/tz-transitions; the sample above is free). DST dates by country: https://plainfoldhq.github.io/dst-dates/
 
 ## Related
 
